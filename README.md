@@ -6,21 +6,23 @@
 |:------:|---------|----------------------:|-------------------------:|
 | 🟣 | administrative | 1 | 0 |
 | 🟢 | adopter | 4 | 0 |
-| 🟡 | contact pending | 12 | 0 |
-| 🔵 | contact pending, need org | 0 | 24 |
+| 🟡 | contactable | 12 | 0 |
+| 🔵 | contactable, need org | 0 | 25 |
 | 🟤 | bad contact info | 0 | 0 |
 | 🔴 | no contact info | 6 | 0 |
-| ⚫ | individual, not eligible<sup>3</sup> | 0 | 29 |
+| ⚫ | individual, not eligible<sup>3</sup> | 0 | 28 |
 
 <sup>1</sup> org count: number of unique orgs among the people with that status.
 
 <sup>2</sup> person count: number of people with that status who are not in an org (no org listed).
 
 <sup>3</sup> individual, not eligible: a person with no org listed and no contact method, or marked as an individual (for example a student). The CNCF TOC FAQ [defines an adopter](https://github.com/cncf/toc/blob/main/FAQ.md#what-is-the-definition-of-an-adopter) as an organization ("any organization that currently and actively, successfully leverages that project..."), so an individual is not eligible to be listed in ADOPTERS.md.
+
+<sup>4</sup> date: the date contact was initiated.
 <!-- status-table:end -->
 
 <!-- followers-table:begin -->
-| num | id | name | org | contact | key | date | notes |
+| num | id | name | org | contact | key | date<sup>4</sup> | notes |
 |----:|----|------|-----|---------|--------|------|-------|
 | 1 | <small>[krook](https://github.com/krook)</small> | <small>Daniel Krook</small> | <small>@cncf </small> | <small>[linked-in](https://www.linkedin.com/in/krook)</small> | 🟣 |  |  |
 | 2 | <small>[degenaro](https://github.com/degenaro)</small> | <small>Lou DeGenaro</small> | <small>IBM</small> | <small>[lou.degenaro​@gmail.com](mailto:lou.degenaro@gmail.com)</small> | 🟢 |  |  |
@@ -70,37 +72,37 @@
 | 46 | <small>[Acuspeedster](https://github.com/Acuspeedster)</small> | <small>ARNAV RAJ</small> |  | <small>[linked-in](https://www.linkedin.com/in/arnav-raj-0b7a44269/)</small> | 🔵 |  |  |
 | 47 | <small>[Champbreed](https://github.com/Champbreed)</small> | <small>Simon Essien</small> |  | <small>[simonessien01​@gmail.com](mailto:simonessien01@gmail.com)</small> | 🔵 | <small>2026-11-19</small> |  |
 | 48 | <small>[Prarthana-1910](https://github.com/Prarthana-1910)</small> | <small>Prarthana Patil</small> |  | <small>[prarthanapatil2006​@gmail.com](mailto:prarthanapatil2006@gmail.com)</small> | 🔵 |  |  |
-| 49 | <small>[itsgnani](https://github.com/itsgnani)</small> | <small>Gnanendra Avvaru</small> |  | <small>[gnani​@wald.ai](mailto:gnani@wald.ai)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 50 | <small>[ptcrash](https://github.com/ptcrash)</small> | <small>Johnny Martin</small> | <small>@clearverified</small> |  | 🔴 |  |  |
-| 51 | <small>[RS-Credentive](https://github.com/RS-Credentive)</small> | <small>Robert Sherwood</small> | <small>@credentive-sec</small> |  | 🔴 |  |  |
-| 52 | <small>[NationalDigitalTwin](https://github.com/NationalDigitalTwin)</small> | <small>National Digital Twin</small> | <small>Department for Business and Trade</small> |  | 🔴 |  |  |
-| 53 | <small>[tom-sandler](https://github.com/tom-sandler)</small> | <small>Tom Sandler</small> | <small>@finnyai </small> |  | 🔴 |  |  |
-| 54 | <small>[rsellers001](https://github.com/rsellers001)</small> | <small>Robert Sellers</small> | <small>KAIM Inc.</small> |  | 🔴 |  |  |
-| 55 | <small>[saintskeeper](https://github.com/saintskeeper)</small> | <small>Walt-</small> | <small>@The-Mines </small> |  | 🔴 |  |  |
-| 56 | <small>[gpeavy](https://github.com/gpeavy)</small> |  |  |  | ⚫ |  |  |
-| 57 | <small>[jonathanhle](https://github.com/jonathanhle)</small> | <small>Jonathan Le</small> |  |  | ⚫ |  |  |
-| 58 | <small>[kil0rome0](https://github.com/kil0rome0)</small> | <small>Karl Rabe</small> |  |  | ⚫ |  |  |
-| 59 | <small>[zachforrest](https://github.com/zachforrest)</small> | <small>Zach Forrest</small> |  |  | ⚫ |  |  |
-| 60 | <small>[markafarrell](https://github.com/markafarrell)</small> |  |  |  | ⚫ |  |  |
-| 61 | <small>[dwiyerr](https://github.com/dwiyerr)</small> |  |  |  | ⚫ |  |  |
-| 62 | <small>[leonbreukelman](https://github.com/leonbreukelman)</small> | <small>Leon Breukelman</small> |  |  | ⚫ |  |  |
-| 63 | <small>[urcus](https://github.com/urcus)</small> | <small>yco</small> |  |  | ⚫ |  |  |
-| 64 | <small>[ChuangLee](https://github.com/ChuangLee)</small> |  |  |  | ⚫ |  |  |
-| 65 | <small>[thaTick](https://github.com/thaTick)</small> |  |  |  | ⚫ |  |  |
-| 66 | <small>[zap51](https://github.com/zap51)</small> | <small>Jayanth Reddy</small> |  |  | ⚫ |  |  |
-| 67 | <small>[soobinkim1](https://github.com/soobinkim1)</small> | <small>Soobin Kim</small> |  |  | ⚫ |  |  |
-| 68 | <small>[k0ty](https://github.com/k0ty)</small> | <small>k0ty</small> |  |  | ⚫ |  |  |
-| 69 | <small>[tarexveff](https://github.com/tarexveff)</small> |  |  |  | ⚫ |  |  |
-| 70 | <small>[MC-marcturpin](https://github.com/MC-marcturpin)</small> |  |  |  | ⚫ |  |  |
-| 71 | <small>[richardlzluo](https://github.com/richardlzluo)</small> | <small>Richard Luo</small> | <small>Carleton University</small> | <small>[linked-in](https://www.linkedin.com/in/richard-luo-400743239/)</small> | ⚫ |  | <small>student</small> |
-| 72 | <small>[WandererJackalope](https://github.com/WandererJackalope)</small> | <small>Jackson Bailey</small> | <small>@ttitamu @oSTEM </small> | <small>[jackson​@jrbailey.tools](mailto:jackson@jrbailey.tools)</small> | ⚫ |  | <small>student</small> |
-| 73 | <small>[root-it-all](https://github.com/root-it-all)</small> | <small>n0r</small> |  |  | ⚫ |  |  |
-| 74 | <small>[mosi-k-platt](https://github.com/mosi-k-platt)</small> |  |  |  | ⚫ |  |  |
-| 75 | <small>[Eagleclaws](https://github.com/Eagleclaws)</small> |  |  |  | ⚫ |  |  |
-| 76 | <small>[jmuddle-via](https://github.com/jmuddle-via)</small> | <small>John Muddle</small> |  |  | ⚫ |  |  |
-| 77 | <small>[barakhamami](https://github.com/barakhamami)</small> |  |  |  | ⚫ |  |  |
-| 78 | <small>[docquien](https://github.com/docquien)</small> | <small>Jesus Luna Garcia</small> |  |  | ⚫ |  |  |
-| 79 | <small>[techserv-nik](https://github.com/techserv-nik)</small> | <small>niklas liljestrand</small> |  |  | ⚫ |  |  |
+| 49 | <small>[techserv-nik](https://github.com/techserv-nik)</small> | <small>niklas liljestrand</small> |  | <small>[linked-in](https://www.linkedin.com/in/niklas-liljestrand/)</small> | 🔵 |  | <small>via linked-in</small> |
+| 50 | <small>[itsgnani](https://github.com/itsgnani)</small> | <small>Gnanendra Avvaru</small> |  | <small>[gnani​@wald.ai](mailto:gnani@wald.ai)</small> | 🔵 | <small>2026-12-03</small> |  |
+| 51 | <small>[ptcrash](https://github.com/ptcrash)</small> | <small>Johnny Martin</small> | <small>@clearverified</small> |  | 🔴 |  |  |
+| 52 | <small>[RS-Credentive](https://github.com/RS-Credentive)</small> | <small>Robert Sherwood</small> | <small>@credentive-sec</small> |  | 🔴 |  |  |
+| 53 | <small>[NationalDigitalTwin](https://github.com/NationalDigitalTwin)</small> | <small>National Digital Twin</small> | <small>Department for Business and Trade</small> |  | 🔴 |  |  |
+| 54 | <small>[tom-sandler](https://github.com/tom-sandler)</small> | <small>Tom Sandler</small> | <small>@finnyai </small> |  | 🔴 |  |  |
+| 55 | <small>[rsellers001](https://github.com/rsellers001)</small> | <small>Robert Sellers</small> | <small>KAIM Inc.</small> |  | 🔴 |  |  |
+| 56 | <small>[saintskeeper](https://github.com/saintskeeper)</small> | <small>Walt-</small> | <small>@The-Mines </small> |  | 🔴 |  |  |
+| 57 | <small>[gpeavy](https://github.com/gpeavy)</small> |  |  |  | ⚫ |  |  |
+| 58 | <small>[jonathanhle](https://github.com/jonathanhle)</small> | <small>Jonathan Le</small> |  |  | ⚫ |  |  |
+| 59 | <small>[kil0rome0](https://github.com/kil0rome0)</small> | <small>Karl Rabe</small> |  |  | ⚫ |  |  |
+| 60 | <small>[zachforrest](https://github.com/zachforrest)</small> | <small>Zach Forrest</small> |  |  | ⚫ |  |  |
+| 61 | <small>[markafarrell](https://github.com/markafarrell)</small> |  |  |  | ⚫ |  |  |
+| 62 | <small>[dwiyerr](https://github.com/dwiyerr)</small> |  |  |  | ⚫ |  |  |
+| 63 | <small>[leonbreukelman](https://github.com/leonbreukelman)</small> | <small>Leon Breukelman</small> |  |  | ⚫ |  |  |
+| 64 | <small>[urcus](https://github.com/urcus)</small> | <small>yco</small> |  |  | ⚫ |  |  |
+| 65 | <small>[ChuangLee](https://github.com/ChuangLee)</small> |  |  |  | ⚫ |  |  |
+| 66 | <small>[thaTick](https://github.com/thaTick)</small> |  |  |  | ⚫ |  |  |
+| 67 | <small>[zap51](https://github.com/zap51)</small> | <small>Jayanth Reddy</small> |  |  | ⚫ |  |  |
+| 68 | <small>[soobinkim1](https://github.com/soobinkim1)</small> | <small>Soobin Kim</small> |  |  | ⚫ |  |  |
+| 69 | <small>[k0ty](https://github.com/k0ty)</small> | <small>k0ty</small> |  |  | ⚫ |  |  |
+| 70 | <small>[tarexveff](https://github.com/tarexveff)</small> |  |  |  | ⚫ |  |  |
+| 71 | <small>[MC-marcturpin](https://github.com/MC-marcturpin)</small> |  |  |  | ⚫ |  |  |
+| 72 | <small>[richardlzluo](https://github.com/richardlzluo)</small> | <small>Richard Luo</small> | <small>Carleton University</small> | <small>[linked-in](https://www.linkedin.com/in/richard-luo-400743239/)</small> | ⚫ |  | <small>student</small> |
+| 73 | <small>[WandererJackalope](https://github.com/WandererJackalope)</small> | <small>Jackson Bailey</small> | <small>@ttitamu @oSTEM </small> | <small>[jackson​@jrbailey.tools](mailto:jackson@jrbailey.tools)</small> | ⚫ |  | <small>student</small> |
+| 74 | <small>[root-it-all](https://github.com/root-it-all)</small> | <small>n0r</small> |  |  | ⚫ |  |  |
+| 75 | <small>[mosi-k-platt](https://github.com/mosi-k-platt)</small> |  |  |  | ⚫ |  |  |
+| 76 | <small>[Eagleclaws](https://github.com/Eagleclaws)</small> |  |  |  | ⚫ |  |  |
+| 77 | <small>[jmuddle-via](https://github.com/jmuddle-via)</small> | <small>John Muddle</small> |  |  | ⚫ |  |  |
+| 78 | <small>[barakhamami](https://github.com/barakhamami)</small> |  |  |  | ⚫ |  |  |
+| 79 | <small>[docquien](https://github.com/docquien)</small> | <small>Jesus Luna Garcia</small> |  |  | ⚫ |  |  |
 | 80 | <small>[THE-GREYAPE](https://github.com/THE-GREYAPE)</small> |  |  |  | ⚫ |  |  |
 | 81 | <small>[zk309118-blip](https://github.com/zk309118-blip)</small> |  |  |  | ⚫ |  |  |
 | 82 | <small>[henry-ages-havoc](https://github.com/henry-ages-havoc)</small> |  |  |  | ⚫ |  |  |
