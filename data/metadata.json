@@ -85,5 +85,12 @@
     "org": "Nozomi Networks",
     "email": "stefano.libero@nozominetworks.com",
     "note": "Maintainer of NozomiNetworks/compliance-as-code"
+  },
+  "allenfbyrd": {
+    "name": "Allen Byrd",
+    "org": "Polycentric Labs, LLC",
+    "email": "allen@allenfbyrd.com",
+    "linkedin": "https://www.linkedin.com/in/allenfbyrd/",
+    "note": "Creator and maintainer of Polycentric-Labs/evidentia (depends on compliance-trestle). Contacted on 2026-12-16. Org email: contact@polycentriclabs.com"
   }
 }
