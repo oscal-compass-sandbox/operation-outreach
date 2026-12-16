@@ -68,5 +68,22 @@
   },
   "adoshi": {
     "email": "alpesh.doshi@fintricity.com"
+  },
+  "matweinb": {
+    "name": "Matt Weinberg",
+    "org": "Amazon Web Services (AWS)",
+    "email": "matweinb@amazon.com",
+    "note": "Confirmed AWS as adopter in ADOPTERS.md"
+  },
+  "hart": {
+    "name": "Hart Rossman",
+    "org": "Amazon Web Services (AWS)",
+    "email": "hart@amazon.com"
+  },
+  "stefano-libero": {
+    "name": "Stefano Libero",
+    "org": "Nozomi Networks",
+    "email": "stefano.libero@nozominetworks.com",
+    "note": "Maintainer of NozomiNetworks/compliance-as-code"
   }
 }
