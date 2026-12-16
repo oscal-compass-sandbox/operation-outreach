@@ -92,5 +92,11 @@
     "email": "allen@allenfbyrd.com",
     "linkedin": "https://www.linkedin.com/in/allenfbyrd/",
     "note": "Creator and maintainer of Polycentric-Labs/evidentia (depends on compliance-trestle). Contacted on 2026-12-16. Org email: contact@polycentriclabs.com"
+  },
+  "morganrcu": {
+    "name": "Rodrigo Cilla Ugarte",
+    "org": "Venturalítica",
+    "email": "info@venturalitica.ai",
+    "note": "Founder of Venturalítica and creator of Venturalitica/venturalitica-sdk (depends on compliance-trestle). Contacted on 2026-12-16."
   }
 }
