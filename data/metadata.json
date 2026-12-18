@@ -101,5 +101,13 @@
   },
   "RS-Credentive": {
     "linkedin": "https://www.linkedin.com/in/rob-sherwood-credentive/"
+  },
+  "HackingGate": {
+    "role": "individual",
+    "note": "Independent software developer focusing on iOS/Apple platforms, self-hosting infrastructure, and GitHub Actions automation (individual, not eligible as an adopter)."
+  },
+  "ZoSam32": {
+    "role": "individual",
+    "note": "No org found (individual, not eligible as an adopter). GitHub repos are DevOps/cloud samples and forks (Ansible, AWS, Azure DevOps, Jenkins); X profile not readable."
   }
 }
