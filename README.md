@@ -9,8 +9,8 @@
 | 🟡 | contactable | 24 | 0 |
 | 🔵 | contactable, need org | 0 | 19 |
 | 🟤 | bad contact info | 0 | 0 |
-| 🔴 | no contact info | 1 | 0 |
-| ⚫ | individual, not eligible<sup>3</sup> | 0 | 34 |
+| 🔴 | no contact info | 0 | 0 |
+| ⚫ | individual, not eligible<sup>3</sup> | 0 | 35 |
 
 <sup>1</sup> org count: number of unique orgs among the people with that status.
 
@@ -80,32 +80,32 @@
 | 54 | <small>[Acuspeedster](https://github.com/Acuspeedster)</small> | <small>ARNAV RAJ</small> |  | <small>[linked-in](https://www.linkedin.com/in/arnav-raj-0b7a44269/)</small> | 🔵 |  |  |
 | 55 | <small>[Champbreed](https://github.com/Champbreed)</small> | <small>Simon Essien</small> |  | <small>[simonessien01​@gmail.com](mailto:simonessien01@gmail.com)</small> | 🔵 | <small>2026-11-19</small> |  |
 | 56 | <small>[itsgnani](https://github.com/itsgnani)</small> | <small>Gnanendra Avvaru</small> |  | <small>[gnani​@wald.ai](mailto:gnani@wald.ai)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 57 | <small>[martimsantos31](https://github.com/martimsantos31)</small> | <small>Martim Santos</small> | <small>Universidade de Aveiro</small> |  | 🔴 |  |  |
-| 58 | <small>[shohel02](https://github.com/shohel02)</small> | <small>Shohel</small> |  |  | ⚫ |  |  |
-| 59 | <small>[gpeavy](https://github.com/gpeavy)</small> |  |  |  | ⚫ |  |  |
-| 60 | <small>[jonathanhle](https://github.com/jonathanhle)</small> | <small>Jonathan Le</small> |  |  | ⚫ |  |  |
-| 61 | <small>[kil0rome0](https://github.com/kil0rome0)</small> | <small>Karl Rabe</small> |  |  | ⚫ |  |  |
-| 62 | <small>[zachforrest](https://github.com/zachforrest)</small> | <small>Zach Forrest</small> |  |  | ⚫ |  |  |
-| 63 | <small>[HackingGate](https://github.com/HackingGate)</small> | <small>Tong</small> |  | <small>[i​@hackinggate.com](mailto:i@hackinggate.com)</small> | ⚫ |  |  |
-| 64 | <small>[markafarrell](https://github.com/markafarrell)</small> |  |  |  | ⚫ |  |  |
-| 65 | <small>[dwiyerr](https://github.com/dwiyerr)</small> |  |  |  | ⚫ |  |  |
-| 66 | <small>[leonbreukelman](https://github.com/leonbreukelman)</small> | <small>Leon Breukelman</small> |  |  | ⚫ |  |  |
-| 67 | <small>[urcus](https://github.com/urcus)</small> | <small>yco</small> |  |  | ⚫ |  |  |
-| 68 | <small>[ChuangLee](https://github.com/ChuangLee)</small> |  |  |  | ⚫ |  |  |
-| 69 | <small>[ZoSam32](https://github.com/ZoSam32)</small> | <small>ZoSam32</small> |  | <small>[x](https://twitter.com/ZoSam32)</small> | ⚫ |  |  |
-| 70 | <small>[thaTick](https://github.com/thaTick)</small> |  |  |  | ⚫ |  |  |
-| 71 | <small>[zap51](https://github.com/zap51)</small> | <small>Jayanth Reddy</small> |  |  | ⚫ |  |  |
-| 72 | <small>[soobinkim1](https://github.com/soobinkim1)</small> | <small>Soobin Kim</small> |  |  | ⚫ |  |  |
-| 73 | <small>[k0ty](https://github.com/k0ty)</small> | <small>k0ty</small> |  |  | ⚫ |  |  |
-| 74 | <small>[tarexveff](https://github.com/tarexveff)</small> |  |  |  | ⚫ |  |  |
-| 75 | <small>[MC-marcturpin](https://github.com/MC-marcturpin)</small> |  |  |  | ⚫ |  |  |
-| 76 | <small>[richardlzluo](https://github.com/richardlzluo)</small> | <small>Richard Luo</small> | <small>Carleton University</small> | <small>[linked-in](https://www.linkedin.com/in/richard-luo-400743239/)</small> | ⚫ |  | <small>student</small> |
-| 77 | <small>[WandererJackalope](https://github.com/WandererJackalope)</small> | <small>Jackson Bailey</small> | <small>@ttitamu @oSTEM </small> | <small>[jackson​@jrbailey.tools](mailto:jackson@jrbailey.tools)</small> | ⚫ |  | <small>student</small> |
-| 78 | <small>[giovanniclima](https://github.com/giovanniclima)</small> | <small>Giovanni Senzani </small> |  | <small>[senzanigiovanni1111​@gmail.com](mailto:senzanigiovanni1111@gmail.com), [linked-in](https://www.linkedin.com/in/giovanni-compiti-liceo-7924931a0/)</small> | ⚫ |  |  |
-| 79 | <small>[root-it-all](https://github.com/root-it-all)</small> | <small>n0r</small> |  |  | ⚫ |  |  |
-| 80 | <small>[mosi-k-platt](https://github.com/mosi-k-platt)</small> |  |  |  | ⚫ |  |  |
-| 81 | <small>[Eagleclaws](https://github.com/Eagleclaws)</small> |  |  |  | ⚫ |  |  |
-| 82 | <small>[jmuddle-via](https://github.com/jmuddle-via)</small> | <small>John Muddle</small> |  |  | ⚫ |  |  |
+| 57 | <small>[shohel02](https://github.com/shohel02)</small> | <small>Shohel</small> |  |  | ⚫ |  |  |
+| 58 | <small>[gpeavy](https://github.com/gpeavy)</small> |  |  |  | ⚫ |  |  |
+| 59 | <small>[jonathanhle](https://github.com/jonathanhle)</small> | <small>Jonathan Le</small> |  |  | ⚫ |  |  |
+| 60 | <small>[kil0rome0](https://github.com/kil0rome0)</small> | <small>Karl Rabe</small> |  |  | ⚫ |  |  |
+| 61 | <small>[zachforrest](https://github.com/zachforrest)</small> | <small>Zach Forrest</small> |  |  | ⚫ |  |  |
+| 62 | <small>[HackingGate](https://github.com/HackingGate)</small> | <small>Tong</small> |  | <small>[i​@hackinggate.com](mailto:i@hackinggate.com)</small> | ⚫ |  |  |
+| 63 | <small>[markafarrell](https://github.com/markafarrell)</small> |  |  |  | ⚫ |  |  |
+| 64 | <small>[dwiyerr](https://github.com/dwiyerr)</small> |  |  |  | ⚫ |  |  |
+| 65 | <small>[leonbreukelman](https://github.com/leonbreukelman)</small> | <small>Leon Breukelman</small> |  |  | ⚫ |  |  |
+| 66 | <small>[urcus](https://github.com/urcus)</small> | <small>yco</small> |  |  | ⚫ |  |  |
+| 67 | <small>[ChuangLee](https://github.com/ChuangLee)</small> |  |  |  | ⚫ |  |  |
+| 68 | <small>[ZoSam32](https://github.com/ZoSam32)</small> | <small>ZoSam32</small> |  | <small>[x](https://twitter.com/ZoSam32)</small> | ⚫ |  |  |
+| 69 | <small>[thaTick](https://github.com/thaTick)</small> |  |  |  | ⚫ |  |  |
+| 70 | <small>[zap51](https://github.com/zap51)</small> | <small>Jayanth Reddy</small> |  |  | ⚫ |  |  |
+| 71 | <small>[soobinkim1](https://github.com/soobinkim1)</small> | <small>Soobin Kim</small> |  |  | ⚫ |  |  |
+| 72 | <small>[k0ty](https://github.com/k0ty)</small> | <small>k0ty</small> |  |  | ⚫ |  |  |
+| 73 | <small>[tarexveff](https://github.com/tarexveff)</small> |  |  |  | ⚫ |  |  |
+| 74 | <small>[MC-marcturpin](https://github.com/MC-marcturpin)</small> |  |  |  | ⚫ |  |  |
+| 75 | <small>[richardlzluo](https://github.com/richardlzluo)</small> | <small>Richard Luo</small> | <small>Carleton University</small> | <small>[linked-in](https://www.linkedin.com/in/richard-luo-400743239/)</small> | ⚫ |  | <small>student</small> |
+| 76 | <small>[WandererJackalope](https://github.com/WandererJackalope)</small> | <small>Jackson Bailey</small> | <small>@ttitamu @oSTEM </small> | <small>[jackson​@jrbailey.tools](mailto:jackson@jrbailey.tools)</small> | ⚫ |  | <small>student</small> |
+| 77 | <small>[giovanniclima](https://github.com/giovanniclima)</small> | <small>Giovanni Senzani </small> |  | <small>[senzanigiovanni1111​@gmail.com](mailto:senzanigiovanni1111@gmail.com), [linked-in](https://www.linkedin.com/in/giovanni-compiti-liceo-7924931a0/)</small> | ⚫ |  |  |
+| 78 | <small>[root-it-all](https://github.com/root-it-all)</small> | <small>n0r</small> |  |  | ⚫ |  |  |
+| 79 | <small>[mosi-k-platt](https://github.com/mosi-k-platt)</small> |  |  |  | ⚫ |  |  |
+| 80 | <small>[Eagleclaws](https://github.com/Eagleclaws)</small> |  |  |  | ⚫ |  |  |
+| 81 | <small>[jmuddle-via](https://github.com/jmuddle-via)</small> | <small>John Muddle</small> |  |  | ⚫ |  |  |
+| 82 | <small>[martimsantos31](https://github.com/martimsantos31)</small> | <small>Martim Santos</small> | <small>Universidade de Aveiro</small> |  | ⚫ |  |  |
 | 83 | <small>[barakhamami](https://github.com/barakhamami)</small> |  |  |  | ⚫ |  |  |
 | 84 | <small>[docquien](https://github.com/docquien)</small> | <small>Jesus Luna Garcia</small> |  |  | ⚫ |  |  |
 | 85 | <small>[thatmlopsguy](https://github.com/thatmlopsguy)</small> |  |  |  | ⚫ |  |  |
