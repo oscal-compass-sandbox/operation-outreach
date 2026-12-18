@@ -6,10 +6,10 @@
 |:------:|---------|----------------------:|-------------------------:|
 | 🟣 | administrative | 1 | 0 |
 | 🟢 | adopter | 4 | 0 |
-| 🟡 | contactable | 23 | 0 |
+| 🟡 | contactable | 24 | 0 |
 | 🔵 | contactable, need org | 0 | 19 |
 | 🟤 | bad contact info | 0 | 0 |
-| 🔴 | no contact info | 2 | 0 |
+| 🔴 | no contact info | 1 | 0 |
 | ⚫ | individual, not eligible<sup>3</sup> | 0 | 34 |
 
 <sup>1</sup> org count: number of unique orgs among the people with that status.
@@ -57,29 +57,29 @@
 | 31 | <small>[brian-ruf](https://github.com/brian-ruf)</small> | <small>Brian Ruf</small> | <small>Ruf Risk (@ruf-risk)</small> | <small>[linked-in](https://www.linkedin.com/in/brianruf)</small> | 🟡 |  |  |
 | 32 | <small>[ethanolivertroy](https://github.com/ethanolivertroy)</small> | <small>Ethan Troy</small> | <small>SpaceXSI</small> | <small>[ethanolivertroy​@gmail.com](mailto:ethanolivertroy@gmail.com), [x](https://x.com/ethantroy), [bluesky](https://bsky.app/profile/ethantroy.com)</small> | 🟡 | <small>2026-11-19</small> |  |
 | 33 | <small>[masteinhauser](https://github.com/masteinhauser)</small> | <small>Myles Steinhauser</small> | <small>@teamportage</small> | <small>[myles.steinhauser​@gmail.com](mailto:myles.steinhauser@gmail.com), [x](https://twitter.com/masteinhauser)</small> | 🟡 | <small>2026-11-19</small> |  |
-| 34 | <small>[topperge](https://github.com/topperge)</small> | <small>Matt Topper</small> | <small>UberEther</small> | <small>[matt​@matttopper.com](mailto:matt@matttopper.com)</small> | 🟡 | <small>2026-11-19</small> |  |
-| 35 | <small>[morganrcu](https://github.com/morganrcu)</small> | <small>Rodrigo Cilla Ugarte</small> | <small>Venturalítica</small> | <small>[info​@venturalitica.ai](mailto:info@venturalitica.ai)</small> | 🟡 | <small>2026-12-16</small> |  |
-| 36 | <small>[techserv-nik](https://github.com/techserv-nik)</small> | <small>niklas liljestrand</small> | <small>Vivicta</small> | <small>[niklas.liljestrand​@vivicta.com](mailto:niklas.liljestrand@vivicta.com), [linked-in](https://www.linkedin.com/in/niklas-liljestrand/)</small> | 🟡 | <small>2026-12-18</small> | <small>via linked-in</small> |
-| 37 | <small>[hagdahl](https://github.com/hagdahl)</small> | <small>David Hagdahl</small> |  | <small>[david​@hagdahl.se](mailto:david@hagdahl.se)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 38 | <small>[sdouche](https://github.com/sdouche)</small> | <small>Sébastien Douche</small> |  | <small>[seb​@nmeos.net](mailto:seb@nmeos.net)</small> | 🔵 | <small>2026-12-03</small> | <small>via [linked-in](https://www.linkedin.com/in/sebastiendouche/)</small> |
-| 39 | <small>[georgalis](https://github.com/georgalis)</small> | <small>George Georgalis</small> |  | <small>[george​@galis.org](mailto:george@galis.org)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 40 | <small>[yoonation](https://github.com/yoonation)</small> | <small>Myoung Hong</small> |  | <small>[linked-in](https://www.linkedin.com/in/myoung-hong/)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 41 | <small>[mvankradenburgh](https://github.com/mvankradenburgh)</small> | <small>Mike Van Kradenburgh</small> |  | <small>[linked-in](https://www.linkedin.com/in/vankradenburgh/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
-| 42 | <small>[moteesh](https://github.com/moteesh)</small> | <small>Moteesh Reddy M</small> |  | <small>[moteesh​@gmail.com](mailto:moteesh@gmail.com), [linked-in](https://www.linkedin.com/in/moteesh/), [x](https://twitter.com/moteesh)</small> | 🔵 |  |  |
-| 43 | <small>[bishnubista](https://github.com/bishnubista)</small> | <small>Bishnu Bista</small> |  | <small>[linked-in](https://www.linkedin.com/in/bishnubista/), [x](https://x.com/bishnubista_)</small> | 🔵 |  |  |
-| 44 | <small>[xnasusx](https://github.com/xnasusx)</small> | <small>Susan Shepard</small> |  | <small>[linked-in](https://www.linkedin.com/in/xnasusx/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
-| 45 | <small>[orvis98](https://github.com/orvis98)</small> | <small>John Enarsson</small> |  | <small>[linked-in](https://www.linkedin.com/in/john-enarsson-b62921199)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 46 | <small>[d-bryan](https://github.com/d-bryan)</small> | <small>Dylan Bryan</small> |  | <small>[linked-in](https://linkedin.com/in/dylan-bryan-dev)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 47 | <small>[austinsonger](https://github.com/austinsonger)</small> | <small>Austin Songer, CISSP</small> |  | <small>[x](https://twitter.com/TheAustinSonger)</small> | 🔵 |  |  |
-| 48 | <small>[dfkunstler](https://github.com/dfkunstler)</small> | <small>fritz kunstler</small> |  | <small>[linked-in](https://www.linkedin.com/in/fritzkunstler/)</small> | 🔵 |  |  |
-| 49 | <small>[mwaites](https://github.com/mwaites)</small> | <small>Marquel Waites</small> |  | <small>[linked-in](https://www.linkedin.com/in/marquelwaites/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
-| 50 | <small>[greg-esper](https://github.com/greg-esper)</small> | <small>Greg Zavitz</small> |  | <small>[linked-in](https://www.linkedin.com/in/gzavitz/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
-| 51 | <small>[tomassantos484](https://github.com/tomassantos484)</small> | <small>Tomas Santos Yciano</small> |  | <small>[linked-in](https://www.linkedin.com/in/tjsy/)</small> | 🔵 |  |  |
-| 52 | <small>[cypr0](https://github.com/cypr0)</small> | <small>Philipp Rosch</small> |  | <small>[linked-in](https://linkedin.com/in/cypr0)</small> | 🔵 | <small>2026-12-16</small> |  |
-| 53 | <small>[Acuspeedster](https://github.com/Acuspeedster)</small> | <small>ARNAV RAJ</small> |  | <small>[linked-in](https://www.linkedin.com/in/arnav-raj-0b7a44269/)</small> | 🔵 |  |  |
-| 54 | <small>[Champbreed](https://github.com/Champbreed)</small> | <small>Simon Essien</small> |  | <small>[simonessien01​@gmail.com](mailto:simonessien01@gmail.com)</small> | 🔵 | <small>2026-11-19</small> |  |
-| 55 | <small>[itsgnani](https://github.com/itsgnani)</small> | <small>Gnanendra Avvaru</small> |  | <small>[gnani​@wald.ai](mailto:gnani@wald.ai)</small> | 🔵 | <small>2026-12-03</small> |  |
-| 56 | <small>[saintskeeper](https://github.com/saintskeeper)</small> | <small>Walt-</small> | <small>@The-Mines </small> |  | 🔴 |  |  |
+| 34 | <small>[saintskeeper](https://github.com/saintskeeper)</small> | <small>Walt-</small> | <small>@The-Mines </small> | <small>[linked-in](https://www.linkedin.com/in/walt-d-418b80142/)</small> | 🟡 |  |  |
+| 35 | <small>[topperge](https://github.com/topperge)</small> | <small>Matt Topper</small> | <small>UberEther</small> | <small>[matt​@matttopper.com](mailto:matt@matttopper.com)</small> | 🟡 | <small>2026-11-19</small> |  |
+| 36 | <small>[morganrcu](https://github.com/morganrcu)</small> | <small>Rodrigo Cilla Ugarte</small> | <small>Venturalítica</small> | <small>[info​@venturalitica.ai](mailto:info@venturalitica.ai)</small> | 🟡 | <small>2026-12-16</small> |  |
+| 37 | <small>[techserv-nik](https://github.com/techserv-nik)</small> | <small>niklas liljestrand</small> | <small>Vivicta</small> | <small>[niklas.liljestrand​@vivicta.com](mailto:niklas.liljestrand@vivicta.com), [linked-in](https://www.linkedin.com/in/niklas-liljestrand/)</small> | 🟡 | <small>2026-12-18</small> | <small>via linked-in</small> |
+| 38 | <small>[hagdahl](https://github.com/hagdahl)</small> | <small>David Hagdahl</small> |  | <small>[david​@hagdahl.se](mailto:david@hagdahl.se)</small> | 🔵 | <small>2026-12-03</small> |  |
+| 39 | <small>[sdouche](https://github.com/sdouche)</small> | <small>Sébastien Douche</small> |  | <small>[seb​@nmeos.net](mailto:seb@nmeos.net)</small> | 🔵 | <small>2026-12-03</small> | <small>via [linked-in](https://www.linkedin.com/in/sebastiendouche/)</small> |
+| 40 | <small>[georgalis](https://github.com/georgalis)</small> | <small>George Georgalis</small> |  | <small>[george​@galis.org](mailto:george@galis.org)</small> | 🔵 | <small>2026-12-03</small> |  |
+| 41 | <small>[yoonation](https://github.com/yoonation)</small> | <small>Myoung Hong</small> |  | <small>[linked-in](https://www.linkedin.com/in/myoung-hong/)</small> | 🔵 | <small>2026-12-03</small> |  |
+| 42 | <small>[mvankradenburgh](https://github.com/mvankradenburgh)</small> | <small>Mike Van Kradenburgh</small> |  | <small>[linked-in](https://www.linkedin.com/in/vankradenburgh/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
+| 43 | <small>[moteesh](https://github.com/moteesh)</small> | <small>Moteesh Reddy M</small> |  | <small>[moteesh​@gmail.com](mailto:moteesh@gmail.com), [linked-in](https://www.linkedin.com/in/moteesh/), [x](https://twitter.com/moteesh)</small> | 🔵 |  |  |
+| 44 | <small>[bishnubista](https://github.com/bishnubista)</small> | <small>Bishnu Bista</small> |  | <small>[linked-in](https://www.linkedin.com/in/bishnubista/), [x](https://x.com/bishnubista_)</small> | 🔵 |  |  |
+| 45 | <small>[xnasusx](https://github.com/xnasusx)</small> | <small>Susan Shepard</small> |  | <small>[linked-in](https://www.linkedin.com/in/xnasusx/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
+| 46 | <small>[orvis98](https://github.com/orvis98)</small> | <small>John Enarsson</small> |  | <small>[linked-in](https://www.linkedin.com/in/john-enarsson-b62921199)</small> | 🔵 | <small>2026-12-03</small> |  |
+| 47 | <small>[d-bryan](https://github.com/d-bryan)</small> | <small>Dylan Bryan</small> |  | <small>[linked-in](https://linkedin.com/in/dylan-bryan-dev)</small> | 🔵 | <small>2026-12-03</small> |  |
+| 48 | <small>[austinsonger](https://github.com/austinsonger)</small> | <small>Austin Songer, CISSP</small> |  | <small>[x](https://twitter.com/TheAustinSonger)</small> | 🔵 |  |  |
+| 49 | <small>[dfkunstler](https://github.com/dfkunstler)</small> | <small>fritz kunstler</small> |  | <small>[linked-in](https://www.linkedin.com/in/fritzkunstler/)</small> | 🔵 |  |  |
+| 50 | <small>[mwaites](https://github.com/mwaites)</small> | <small>Marquel Waites</small> |  | <small>[linked-in](https://www.linkedin.com/in/marquelwaites/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
+| 51 | <small>[greg-esper](https://github.com/greg-esper)</small> | <small>Greg Zavitz</small> |  | <small>[linked-in](https://www.linkedin.com/in/gzavitz/)</small> | 🔵 | <small>2026-12-03</small> | <small>via linked-in</small> |
+| 52 | <small>[tomassantos484](https://github.com/tomassantos484)</small> | <small>Tomas Santos Yciano</small> |  | <small>[linked-in](https://www.linkedin.com/in/tjsy/)</small> | 🔵 |  |  |
+| 53 | <small>[cypr0](https://github.com/cypr0)</small> | <small>Philipp Rosch</small> |  | <small>[linked-in](https://linkedin.com/in/cypr0)</small> | 🔵 | <small>2026-12-16</small> |  |
+| 54 | <small>[Acuspeedster](https://github.com/Acuspeedster)</small> | <small>ARNAV RAJ</small> |  | <small>[linked-in](https://www.linkedin.com/in/arnav-raj-0b7a44269/)</small> | 🔵 |  |  |
+| 55 | <small>[Champbreed](https://github.com/Champbreed)</small> | <small>Simon Essien</small> |  | <small>[simonessien01​@gmail.com](mailto:simonessien01@gmail.com)</small> | 🔵 | <small>2026-11-19</small> |  |
+| 56 | <small>[itsgnani](https://github.com/itsgnani)</small> | <small>Gnanendra Avvaru</small> |  | <small>[gnani​@wald.ai](mailto:gnani@wald.ai)</small> | 🔵 | <small>2026-12-03</small> |  |
 | 57 | <small>[martimsantos31](https://github.com/martimsantos31)</small> | <small>Martim Santos</small> | <small>Universidade de Aveiro</small> |  | 🔴 |  |  |
 | 58 | <small>[shohel02](https://github.com/shohel02)</small> | <small>Shohel</small> |  |  | ⚫ |  |  |
 | 59 | <small>[gpeavy](https://github.com/gpeavy)</small> |  |  |  | ⚫ |  |  |
