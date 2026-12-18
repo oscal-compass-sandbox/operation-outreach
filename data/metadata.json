@@ -124,6 +124,10 @@
   "moteesh-reddy": {
     "duplicate_of": "moteesh"
   },
+  "NationalDigitalTwin": {
+    "email": "ndtp@businessandtrade.gov.uk",
+    "note": "Shared account of the UK National Digital Twin Programme (NDTP), Department for Business and Trade. Email is the contact address of the National-Digital-Twin GitHub org (ndtp.co.uk); NDTP has an Open Source Program Office."
+  },
   "ZoSam32": {
     "role": "individual",
     "note": "No org found (individual, not eligible as an adopter). GitHub repos are DevOps/cloud samples and forks (Ansible, AWS, Azure DevOps, Jenkins); X profile not readable."
