@@ -61,7 +61,10 @@
     "linkedin": "https://www.linkedin.com/in/vankradenburgh/"
   },
   "techserv-nik": {
-    "linkedin": "https://www.linkedin.com/in/niklas-liljestrand/"
+    "org": "Vivicta",
+    "email": "niklas.liljestrand@vivicta.com",
+    "linkedin": "https://www.linkedin.com/in/niklas-liljestrand/",
+    "note": "Work email; org derived from the vivicta.com domain."
   },
   "Cach30verfl0w": {
     "email": "contact@cach30verfl0w.net"
