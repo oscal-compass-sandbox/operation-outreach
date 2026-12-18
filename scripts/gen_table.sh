@@ -11,6 +11,7 @@
 # blue = need org (has a contact method but no org; green/purple win),
 # black = individual, not eligible (no org and no contact method, or metadata.json "role": "individual", e.g. a student; CNCF adopters are organizations; green/purple win).
 # metadata.json "note" is free text for the maintainers; it is not shown in the table.
+# metadata.json "duplicate_of": "<login>" omits this login's row (a second account of a person listed under that login).
 # Any other text in the status cell is preserved.
 set -euo pipefail
 
@@ -110,6 +111,8 @@ stats=$(mktemp)   # one "<dot><TAB><org key>" line per dot per person, for the s
 # sorted: administrators first, then adopters, then by org (people with no org last), original order within an org
 while read -r login; do
     [ -n "$login" ] || continue
+    # Second account of a person already listed under another login: no row of its own
+    if [ -f "$METADATA" ] && [ -n "$(jq -r --arg l "$login" '.[$l].duplicate_of // empty' "$METADATA")" ]; then continue; fi
     u="$DATA_DIR/users/$login.json"; s="$DATA_DIR/users/$login.social.json"
     name=$(jq -r '.name // ""' "$u")
     org=$(normalize_org "$(jq -r '.company // ""' "$u")")
@@ -141,7 +144,8 @@ while read -r login; do
     fi
     [ "$m_role" = "administrative" ] && dots="$dots$ADMIN_DOT"   # order: adopter, then admin
     status="$dots${status:+ $status}"
-    # Single contact method, in order of preference: e-mail, linked-in, x, mastodon, bluesky
+    # All known contact methods, in priority order: e-mail, linked-in, x, mastodon, bluesky
+    # (including those of any "duplicate_of" accounts of this person; repeated values are dropped)
     contact=""
     tw=$(jq -r '[.[] | select(.provider=="twitter") | .url][0] // ""' "$s")
     if [ -z "$tw" ]; then
@@ -150,14 +154,44 @@ while read -r login; do
     fi
     ma=$(jq -r '[.[] | select(.provider=="mastodon") | .url][0] // ""' "$s")
     bs=$(jq -r '[.[] | select(.provider=="bluesky") | .url][0] // ""' "$s")
-    if [ -n "$email" ]; then
-      # U+200B before "@" lets long e-mail addresses wrap, keeping the table narrow
-      contact="[${email/@/$'\u200b'@}](mailto:$email)"
-    else
-      for pair in "linked-in|$li" "x|$tw" "mastodon|$ma" "bluesky|$bs"; do
-        [ -n "${pair#*|}" ] && { contact="[${pair%%|*}](${pair#*|})"; break; }
+    emails=("$email"); lis=("$li"); tws=("$tw"); mas=("$ma"); bss=("$bs")
+    while read -r dup; do
+      [ -n "$dup" ] || continue
+      du="$DATA_DIR/users/$dup.json"; ds="$DATA_DIR/users/$dup.social.json"
+      emails+=("$(jq -r '.email // ""' "$du")")
+      d_li=$(jq -r '[.[] | select(.provider=="linkedin") | .url][0] // ""' "$ds")
+      if [ -z "$d_li" ]; then
+        d_li=$(jq -r 'if ((.blog // "") | test("linkedin\\.com"; "i")) then .blog else "" end' "$du")
+      fi
+      lis+=("$d_li")
+      d_tw=$(jq -r '[.[] | select(.provider=="twitter") | .url][0] // ""' "$ds")
+      if [ -z "$d_tw" ]; then
+        d_user=$(jq -r '.twitter_username // ""' "$du")
+        if [ -n "$d_user" ]; then d_tw="https://x.com/$d_user"; fi
+      fi
+      tws+=("$d_tw")
+      mas+=("$(jq -r '[.[] | select(.provider=="mastodon") | .url][0] // ""' "$ds")")
+      bss+=("$(jq -r '[.[] | select(.provider=="bluesky") | .url][0] // ""' "$ds")")
+    done < <(if [ -f "$METADATA" ]; then jq -r --arg l "$login" 'to_entries[] | select(.value.duplicate_of == $l) | .key' "$METADATA"; fi)
+    parts=(); unset seen; declare -A seen
+    for v in "${emails[@]}"; do
+      if [ -n "$v" ] && [ -z "${seen[${v,,}]:-}" ]; then
+        seen[${v,,}]=1
+        # U+200B before "@" lets long e-mail addresses wrap, keeping the table narrow
+        parts+=("[${v/@/$'\u200b'@}](mailto:$v)")
+      fi
+    done
+    for pair in "linked-in:lis" "x:tws" "mastodon:mas" "bluesky:bss"; do
+      label="${pair%%:*}"; declare -n vals="${pair#*:}"
+      for v in "${vals[@]}"; do
+        if [ -n "$v" ] && [ -z "${seen[${v,,}]:-}" ]; then
+          seen[${v,,}]=1
+          parts+=("[$label]($v)")
+        fi
       done
-    fi
+      unset -n vals
+    done
+    for p in "${parts[@]}"; do contact="${contact:+$contact, }$p"; done
     key=2; [[ "$status" == *"$ADOPTER_DOT"* ]] && key=1; [[ "$status" == *"$ADMIN_DOT"* ]] && key=0
     if [ "$m_role" = "individual" ] && [ -z "$dots" ]; then
       # Marked as an individual in metadata (e.g. a student): not eligible even if an org is listed

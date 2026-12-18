@@ -106,6 +106,12 @@
     "role": "individual",
     "note": "Independent software developer focusing on iOS/Apple platforms, self-hosting infrastructure, and GitHub Actions automation (individual, not eligible as an adopter)."
   },
+  "moteesh": {
+    "note": "Same person as moteesh-reddy (second GitHub account; its contact methods are merged into this row). Blog www.moteesh.com."
+  },
+  "moteesh-reddy": {
+    "duplicate_of": "moteesh"
+  },
   "ZoSam32": {
     "role": "individual",
     "note": "No org found (individual, not eligible as an adopter). GitHub repos are DevOps/cloud samples and forks (Ansible, AWS, Azure DevOps, Jenkins); X profile not readable."
